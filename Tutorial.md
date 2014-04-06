@@ -25,4 +25,4 @@ Then just run
 ```bash
 cxxnet_learner ./example/MNIST.conf
 ```
-Then you will get a nearly 98% correct model in just several seconds.
+Then you will get a nearly 98% correct result in just several seconds.
