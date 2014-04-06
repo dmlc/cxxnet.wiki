@@ -20,4 +20,6 @@ This is the documentation for [CXXNET](https://github.com/antinucleon/cxxnet), t
 * [Normalization Layer](norm_layer)
  How to set parameters for normalization layer in the neural network
 
+### Using [CXXNET](https://github.com/antinucleon/cxxnet) to train on a full ImageNet dataset in [Alex Krizhevsky way] (www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
+
 ### Make improvement to [CXXNET](https://github.com/antinucleon/cxxnet)
