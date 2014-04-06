@@ -9,6 +9,8 @@ This is the documentation for [CXXNET](https://github.com/antinucleon/cxxnet), t
  How to set global parameters for neural network
 * [Data Iterator](data_iterator)
  How to set data iterator for your own data
+* [Updater](updater)
+ How to set hyper-parameters for learning procedure
 * [Connection Layer](connection_layer)
  How to set parameters for layer connect the neural network
 * [Activation Layer](activation_layer)
