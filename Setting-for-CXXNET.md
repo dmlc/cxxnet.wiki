@@ -156,6 +156,32 @@ image_bin = path to the image binary file
 #### Updater
 #### Connection Layer
 #### Activation Layer
+We provide common active layers including _Softmax_ , _Rectified Linear_ , _Sigmoid_ , _Tanh_, _Soft Plus_ ,and so on. Here we treat _Dropout_ as a special activation layer. Declare layer should follow the general configuration format
+```bash
+layer[ from_num -> to_num ] = layer_type:nick
+``` 
+
+* **Rectified Linear** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[4->5] = relu:rl3
+```
+* **Tanh** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[2->3] = tanh:th2
+```
+* **Soft Plus** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[2->3] = softplus:sp2
+```
+* **Dropout** Layer need to set _to_num_ equal the _from_num_, eg
+```bash
+layer[3->3] = dropout:dp
+```
+* **Softmax** Layer need to set _to_num_ equal the _from_num_, eg
+```bash
+layer[5->5] = softmax:sm
+```
+
 #### Convolution Layer
 #### Pooling Layer
 #### Normalization Layer
