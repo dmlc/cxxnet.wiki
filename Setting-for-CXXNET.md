@@ -184,4 +184,35 @@ layer[5->5] = softmax:sm
 
 #### Convolution Layer
 #### Pooling Layer
+Currectly we provide 3 Pooling methods: _Sum Pooling_ , _Max Pooling_ and _Average Pooling_ .
+All pooling layers shared same option kinds _stride_ and _kernel_size_
+* **Sum Pooling** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[4->5] = sum_pooling
+  kernel_size = 3
+  stride = 2
+```
+* **Max Pooling** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[4->5] = max_pooling
+  kernel_size = 3
+  stride = 2
+```
+* **Average Pooling** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[4->5] = avg_pooling
+  kernel_size = 3
+  stride = 2
+```
+
 #### Normalization Layer
+Currently we provide Local Response Normalization for convolution layer. LRN normalize the response of nearby kernels. Details can be found in the Alex's paper.
+```bash
+layer[3->4] = lrn
+  local_size = 5
+  alpha = 0.001
+  beta = 0.75
+  knorm = 1
+``` 
+* **local_size** change the nearby kernel size to be evaluated 
+* **alpha, beta and knorm** is normalization param.
