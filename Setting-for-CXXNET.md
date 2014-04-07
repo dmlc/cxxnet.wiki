@@ -155,6 +155,24 @@ image_bin = path to the image binary file
 
 #### Updater
 #### Connection Layer
+Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
+* **Flatten Layer** is used for flatten convolution layer. After flattening, we can use convolution output in the feed forward neural network. Here is an example:
+```bash
+layer[15->16] = flatten
+```
+* **Fully Connection Layer** fully connection layer is the basic element in feed forward neural network.
+```bash
+layer[18->19] = fullc
+  nhidden = 1024
+```
+* **Drop Connection Layer** is still in experiment, It drops connection between two layer
+```bash
+layer[18->19] = dropconn
+  threshold = 0.5
+  nhidden = 1024
+```
+* **threshold** is the threshold to abandon an edge.
+
 #### Activation Layer
 We provide common active layers including _Softmax_ , _Rectified Linear_ , _Sigmoid_ , _Tanh_, _Soft Plus_ ,and so on. Here we treat _Dropout_ as a special activation layer. Declare layer should follow the general configuration format
 ```bash
@@ -176,7 +194,9 @@ layer[2->3] = softplus:sp2
 * **Dropout** Layer need to set _to_num_ equal the _from_num_, eg
 ```bash
 layer[3->3] = dropout:dp
+  threshold = 0.5
 ```
+* **threshold** is the threshold to abandon an edge.
 * **Softmax** Layer need to set _to_num_ equal the _from_num_, eg
 ```bash
 layer[5->5] = softmax:sm
