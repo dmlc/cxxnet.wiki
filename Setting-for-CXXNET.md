@@ -154,6 +154,58 @@ image_bin = path to the image binary file
 * To generate **image_bin** file, you need to use the tool [im2bin](https://github.com/antinucleon/cxxnet/blob/master/tools/im2bin.cpp) in the tools folder.
 
 #### Updater
+In default, the cxxnet will use the SGDUpdater. 
+* Basic configuration:
+```bash
+updater = sgd
+eta = 0.01
+momentum = 0.9
+wd = 0.0005
+```
+* **eta** is known as learning rate
+* **momentum** is momentum
+* **wd** is known as weight decay
+There are some advanced feature for SGDUpdater, like learning rate scheduling. We provides 3 learning rate scheduling method: _constant_ , _expdecay_ and _polydecay_ .
+* Example of **constant** scheduling : In this way the learning rate keep same
+```bash
+updater = sgd
+eta = 0.01
+momentum = 0.9
+wd = 0.0005
+schedule = constant
+```
+* Example of **expdecay** scheduling: In this way the learning rate drop in exponential way
+```bash
+updater = sgd
+eta = 0.01
+momentum = 0.9
+wd = 0.0005
+schedule = expdecay
+start_epoch = 15
+minimum_lr = 0.001
+gamma = 0.1
+```
+* **start_epoch** start learning rate scheduling after epoch
+* **minimum_lr** minimum of learning rate
+* **gamma** learning decay param, detail is [here]()
+
+* Example of **polydecay**  scheduling: In this way the learning rate drop in polynomial way
+```bash
+updater = sgd
+eta = 0.01
+momentum = 0.9
+wd = 0.0005
+schedule = polydecay
+start_epoch = 15
+minimum_lr = 0.001
+alpha = 0.001
+gamma = 0.1
+```
+* **start_epoch** start learning rate scheduling after epoch
+* **minimum_lr** minimum of learning rate
+* **gamma** learning decay param, detail is [here]()
+* **alpha** learning decay param, detail is [here]()
+
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
 * **Flatten Layer** is used for flatten convolution layer. After flattening, we can use convolution output in the feed forward neural network. Here is an example:
