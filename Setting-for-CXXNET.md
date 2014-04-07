@@ -1,4 +1,4 @@
-### General 
+### Global setting
 Global setting is to set parameters which is used globally. Global setting parameters are in any sectiions outside netconfig and iter. To understand better, you may find compare to the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) can be helpful
 ### Set working hardware
 * To use CPU, set the field
