@@ -9,7 +9,10 @@ dev = cpu
 ```bash
 dev = gpu
 ```
-- If complied with [NVML](https://developer.nvidia.com/nvidia-management-library-nvml), [CXXNET](https://github.com/antinucleon/cxxnet) will automatically choose the GPU device with largest free memory as the computing device; Or it will choose device 0. 
+We can also set specific device(say device 1) by using
+```bash
+dev = gpu:1
+```
 
 ### Print information
 * To print training error evaluation, just set this field to 1
