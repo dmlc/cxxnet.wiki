@@ -1,7 +1,11 @@
+#### Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf)
 ### Before you start
 * Download the [MNIST](http://yann.lecun.com/exdb/mnist/) dataset, keep the gz files and don't decompress it
 
-### Change the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) file
+### Setup data iterator configuration 
+CXXNET use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
+Here is an example for MNIST
+#### Setup training iterator
 * Change _**path_image**_ to the path of training image file, change _**path_label**_  to the path of training label file you download just now
 ```bash
 data = train
@@ -9,18 +13,65 @@ iter = mnist
     path_img = "../data/mnist/train-images-idx3-ubyte.gz"
     path_label = "../data/mnist/train-labels-idx1-ubyte.gz"
     shuffle = 1
-    batch_size = 100
 iter = end
 ```
+#### Setup test iterator
 * Change _**path_image**_ to the path of test image file, change _**path_label**_ to the path of test label file you download just now
 ```bash
 eval = test
 iter = mnist
     path_img = "../data/mnist/t10k-images-idx3-ubyte.gz"
     path_label = "../data/mnist/t10k-labels-idx1-ubyte.gz"
-    batch_size = 100
 iter = end
 ```
+#### Setup network structure
+Network structure start with declaration _"netconfig=start"_ and end with _"netconfig=end"_. They layer is declared in the format _"**layer[** from_num **->** to_num **]** = **layer_type**:nick"_ Then comes the parameters of the layer.
+Here is an example for MNIST
+```bash
+netconfig=start
+layer[0->1] = fullc:fc1
+  nhidden = 100
+  init_sigma = 0.01
+layer[1->2] = sigmoid:se1
+layer[2->3] = fullc:fc1
+  nhidden = 10
+  init_sigma = 0.01
+layer[3->3] = softmax
+netconfig=end
+```
+Notice some special layer like _softmax_ and _dropout_ use self-loop.
+#### Setup input size and batch size
+In this section, we need to set the input shape and batch size. The input shape should be 3 numbers, split by ','; The 3 numbers is channel, height and width for 3D input or 1, 1, dim for 1D vector input. In this example it is 
+```bash
+input_shape = 1,1,784
+batch_size = 100
+```
+#### Setup global parameters
+Global parameters are used for setting the trainer behavior. In this example, we use the following configuration. 
+```bash
+dev = cpu
+save_model = 15
+max_round = 15
+num_round = 15
+train_eval = 1
+random_type = gaussian
+```
+First set working device **dev** ( _cpu_ or _gpu_ ); frequent to save mode **save_model** ; training round **num_round** and **max_round** and whether to print training set evaluation **train_eval**. The **random_type** defines weight initialization method. We provides ( _gaussian_ method and _xavier_ method)
+
+#### Setup learning parameters
+learning parameter change the updater behavior. _eta_ is known as learning rate, and _wd_ is known as weight decay. And _momentum_ will help train faster.
+```bash
+eta = 0.1
+momentum = 0.9
+wd  = 0.0
+```
+#### Metric method
+For classification, we use _error_ to metric performance. So set
+```bash
+metric = error
+```
+#### Running experiment
+Make a folder named _"models"_ for saving the training model in the same folder you calling cxxnet_learner  
 Then just run
 ```bash
 cxxnet_learner ./example/MNIST.conf
