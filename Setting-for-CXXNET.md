@@ -1,4 +1,4 @@
-### Global setting
+#### Global setting
 Global setting is to set parameters which is used globally. Global setting parameters are in any sectiions outside netconfig and iter. To understand better, you may find compare to the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) can be helpful
 #### Set working hardware
 * To use CPU, set the field
@@ -203,6 +203,18 @@ layer[5->5] = softmax:sm
 ```
 
 #### Convolution Layer
+Our convolution implementation is fastest so far. And it is extremely easy to use. The configuration looks like
+```bash
+layer[0->1] = conv
+  kernel_size = 11
+  stride = 4
+  nchannel = 96
+```
+* **kernel_size** is the convolution kernel size
+* **stride** is stride for convolution operation
+* **nchannel** is the output channel
+* **temp_col_max** is the maximum size in convolution operation. The default value is 64, means the maximum size of temp_col is 64MB. Adjusting this variable may boost speed in training especially the input size is small in the convolution network.    
+
 #### Pooling Layer
 Currectly we provide 3 Pooling methods: _Sum Pooling_ , _Max Pooling_ and _Average Pooling_ .
 All pooling layers shared same option kinds _stride_ and _kernel_size_
