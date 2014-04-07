@@ -33,8 +33,13 @@ print_step = 100
 
 #### Set round of training
 There are two field handle training round together: _**num_round**_ and _**max_round**_
-* **num_round** is used for number of round to train
-* **max_round** is used for maximum number of round to train
+* _**num_round**_ is used for number of round to train
+* _**max_round**_ is used for maximum number of round to train
+```bash
+num_round = 15
+max_round = 15
+```
+This configuration will  make cxxnet train for 15 round on the training data.
 
 #### Saving model and continue training
 * To save model while training round, set this field to saving frequent(a number)
@@ -49,10 +54,51 @@ continue_training = 1
 name_model_in = path of model file
 ```
 #### Prediction
-In default, cxxnet treats the configuration file as a training configuration. To make it save out the eval result, add these fields into the configuration file:
+* In default, cxxnet treats the configuration file as a training configuration. To make it save out the eval result, add these fields into the configuration file:
 ```bash
 task = predict
 model_in = ./models/0014.model
 pred = pred.txt
 ```
-In which the _*mode_in*_ is the path to the model which we need to use for prediction. The _*pred*_ field is the file we will save the result.
+* In which the _*mode_in*_ is the path to the model which we need to use for prediction. The _*pred*_ field is the file we will save the result.
+
+#### Data Iterator
+* We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image. To boost performance, we provide thread buffer for loading. 
+Declarer the iterator in the form
+```bash
+iter = iterator_type
+iter = end
+``` 
+* The basic iterator type is **mnist** , **spfeat** , **cifar** , **image** , **imgbin**
+* To use thread buffer, declare in this form
+```bash
+iter = iterator_type
+other field
+iter = threadbuffer
+iter = end
+``` 
+##### Preprocessing option
+```bash
+rand_crop = 1
+rand_mirror = 1
+divideby = 256
+image_mean = "img_mean.bin"
+```
+##### MNIST Iterator
+* Required fields
+```bash
+path_img = path to sz file of image
+path_label = path to gz file of label
+input_flat = 1
+```
+* Option field
+```bash
+shuffle
+
+```
+### Updater
+### Connection Layer
+### Activation Layer
+### Convolution Layer
+### Pooling Layer
+### Normalization Layer
