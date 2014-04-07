@@ -3,7 +3,7 @@
 * Download the [MNIST](http://yann.lecun.com/exdb/mnist/) dataset, keep the gz files and don't decompress it
 
 ### Setup data iterator configuration 
-CXXNET use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
+cxxnet use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
 Here is an example for MNIST
 #### Setup training iterator
 * Change _**path_image**_ to the path of training image file, change _**path_label**_  to the path of training label file you download just now
@@ -77,3 +77,16 @@ Then just run
 cxxnet_learner ./example/MNIST.conf
 ```
 Then you will get a nearly 98% correct result in just several seconds.
+#### Do prediction
+Add these info in the configure file _MNIST.conf_
+```bash
+task = predict
+model_in = ./models/0014.model
+pred = pred.txt
+```
+Then change eval iter to point the data you want to predict, 
+run
+```bash
+cxxnet_learner ./example/MNIST.conf
+```
+The prediction result will be stored in the pred.txt
