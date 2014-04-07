@@ -1,25 +1,25 @@
 This is the documentation for CXXNET, the fastest and easiest implementation for neural network in CPU/GPU
 
 ### Getting started
-* Read [Tutorial](tutorial) to get started, play CXXNET on MNIST
+* Read [Tutorial](tutorial) to get started, play cxxnet on MNIST
 
 
 ### Building your own neural network 
-* [Global Setting](global_setting)
+* [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#global-setting)
  How to set global parameters for neural network
-* [Data Iterator](data_iterator)
+* [Data Iterator](https://github.com/antinucleon/cxxnet/wiki/_preview#data-iterator)
  How to set data iterator for your own data
-* [Updater](updater)
+* [Updater](https://github.com/antinucleon/cxxnet/wiki/_preview#updater)
  How to set hyper-parameters for learning procedure
-* [Connection Layer](connection_layer)
+* [Connection Layer](https://github.com/antinucleon/cxxnet/wiki/_preview#connection-layer)
  How to set parameters for layer connect the neural network
-* [Activation Layer](activation_layer)
+* [Activation Layer](https://github.com/antinucleon/cxxnet/wiki/_preview#activation-layer)
  How to set activation layer in the neural network
-* [Convolution Layer](conv_layer)
+* [Convolution Layer](https://github.com/antinucleon/cxxnet/wiki/_preview#convolution-layer)
  How to set parameters for conv layer in the neural network
-* [Pooling Layer](pooling_layer)
+* [Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/_preview#pooling-layer)
  How to set parameters for pooling layer in the neural network
-* [Normalization Layer](norm_layer)
+* [Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/_preview#normalization-layer)
  How to set parameters for normalization layer in the neural network
 
 ### Using CXXNET to train on a full ImageNet dataset in [Alex Krizhevsky way] (www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
