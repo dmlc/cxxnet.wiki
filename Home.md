@@ -1,7 +1,7 @@
-This is the documentation for [CXXNET](https://github.com/antinucleon/cxxnet), the fastest and easiest implementation for neural network in CPU/GPU
+This is the documentation for CXXNET, the fastest and easiest implementation for neural network in CPU/GPU
 
 ### Getting started
-* Read [Tutorial](tutorial) to get started, play [CXXNET](https://github.com/antinucleon/cxxnet) on MNIST
+* Read [Tutorial](tutorial) to get started, play CXXNET on MNIST
 
 
 ### Building your own neural network 
@@ -22,6 +22,6 @@ This is the documentation for [CXXNET](https://github.com/antinucleon/cxxnet), t
 * [Normalization Layer](norm_layer)
  How to set parameters for normalization layer in the neural network
 
-### Using [CXXNET](https://github.com/antinucleon/cxxnet) to train on a full ImageNet dataset in [Alex Krizhevsky way] (www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
+### Using CXXNET to train on a full ImageNet dataset in [Alex Krizhevsky way] (www.cs.toronto.edu/~fritz/absps/imagenet.pdf)
 
-### Make improvement to [CXXNET](https://github.com/antinucleon/cxxnet)
+### Make improvement to CXXNET
