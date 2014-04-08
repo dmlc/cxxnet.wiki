@@ -2,7 +2,9 @@ This tutorial will show you how to use cxxnet train a feed forward neural networ
 
 ### Feed Forward Example
 ===
-Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST.conf)
+Reference configuration example [MNIST.conf]
+(https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST.conf)
+
 ### Before you start
 * Run the command `./run.sh MNIST.conf` in the folder `example/MNIST/` to get data. 
 
@@ -101,7 +103,9 @@ The prediction result will be stored in the pred.txt
 
 ### Continue Training
 ===
-Reference configuration example [MNIST_continue.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_continue.conf)
+Reference configuration example [MNIST_continue.conf]
+(https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_continue.conf)
+
 Now we get a model file `models/0014.model`. 
 Add these configuration into the original configuration file:
 ```bash
@@ -114,6 +118,7 @@ If use `continue=1` instead of `model_in`, cxxnet will search the model folder a
 ### Convolution Example
 ===
 Reference configuration example [MNIST_CONV.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_CONV.conf)
+
 Use convolution layer is easy in cxxnet. Based on previous configuration, make the following changes
 * Data Iterator, set `input_flat = 0` to make input in 3D: (1,28,28)
 ```bash
