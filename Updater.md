@@ -8,7 +8,13 @@ this page introduce updater setting for cxxnet
 
 =
 #### Updater
-In default, the cxxnet will use the SGDUpdater. 
+In default, the cxxnet will use the SGDUpdater.
+The `eta`, `wd` and `momentum` can be set differently to `wmat` or `bias`, by configure 
+```bias
+wmat:eta = 0.1
+bias:eta = 0.2
+```
+If not specify the target, the setting will take effect globally.  
 * Basic configuration:
 ```bash
 updater = sgd
