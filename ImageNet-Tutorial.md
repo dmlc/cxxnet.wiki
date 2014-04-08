@@ -49,12 +49,12 @@ You can save the evaluation result into the file `eval.log`
 
 =
 ### Acknowledgment
-The network parameter scheduling is adapted from configuration provided by Caffe
+* Reference: Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "ImageNet Classification with Deep Convolutional Neural Networks." NIPS. Vol. 1. No. 2. 2012.
+* The network parameter scheduling is adapted from configuration provided by Caffe
 
-=
-### Reference
 
-Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "ImageNet Classification with Deep Convolutional Neural Networks." NIPS. Vol. 1. No. 2. 2012.
+
+
 
 
 
