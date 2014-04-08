@@ -19,7 +19,7 @@ Indeed you can set any parameter in the global area. Local setting has higher pr
 ```bash
 cxxnet_learner config.conf dev=gpu
 ```
-Then the program will run in gpu mode. The settings in command line will override settings in config file, this allows easy change of parameters via command line if you want to quick try different kinds of options.
+Then the program will run in gpu mode. Note in command line mode, we must ensure ```dev=gpu``` contains no space so that they are passed in as single argument. The settings in command line will override settings in config file, this allows easy change of parameters via command line if you want to quick try different kinds of options.
 
 =
 #### Set working hardware
