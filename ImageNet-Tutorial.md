@@ -36,7 +36,7 @@ im2bin ./train.lst ./resized256_images/ TRAIN.BIN
 Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
 By calling 
 ```bash
-cxxnet_learner ./Alex.conf 2>eval.log'
+cxxnet_learner ./Alex.conf 2>eval.log
 ```
 You can save the evaluation result into the file `eval.log` 
 
