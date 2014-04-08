@@ -3,7 +3,7 @@ This page will introduce data input method in cxxnet
 
 =
 
-**General Data Iterator Setting**
+**Data Iterator Setting**
 * [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
 
 **Preprocessing options**
@@ -38,14 +38,6 @@ iter = end
 ``` 
 
 =
-##### General Preprocessing Options 
-```bash
-divideby = 256
-image_mean = "img_mean.bin"
-```
-* **divideby** normalize the data by dividing a value
-* **image_mean** normalize the data by minus the mean of all image. The value is the path of the mean image file. If the file doesn't exist, cxxnet will generate one. 
-
 ##### MNIST/CIFAR Preprocessing Options
 ```bash
 shuffle = 1
@@ -57,10 +49,13 @@ shuffle = 1
 ```bash
 rand_crop = 1
 rand_mirror = 1
+divideby = 256
+image_mean = "img_mean.bin"
 ```
 * **rand_crop** set 1 for cropping image to a larger space
 * **rand_mirror** set 1 for random mirroring the **training data**
-
+* **divideby** normalize the data by dividing a value
+* **image_mean** normalize the data by minus the mean of all image. The value is the path of the mean image file. If the file doesn't exist, cxxnet will generate one. 
 
 =
 ##### MNIST Iterator
