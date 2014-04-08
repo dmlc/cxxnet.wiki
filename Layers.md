@@ -1,19 +1,25 @@
 #### Introduction
 This page will introduce layers supported by cxxnet, including
-
+[Flatten Layer]() [Fully Connection Layer]() [Drop Connection Layer]()
 
 
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
+
+###### Flatten Layer
 * **Flatten Layer** is used for flatten convolution layer. After flattening, we can use convolution output in the feed forward neural network. Here is an example:
 ```bash
 layer[15->16] = flatten
 ```
+
+###### Fully Connection Layer
 * **Fully Connection Layer** fully connection layer is the basic element in feed forward neural network.
 ```bash
 layer[18->19] = fullc
   nhidden = 1024
 ```
+
+###### Drop Connection Layer
 * **Drop Connection Layer** is still in experiment, It drops connection between two layer
 ```bash
 layer[18->19] = dropconn
