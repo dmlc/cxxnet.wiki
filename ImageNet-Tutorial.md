@@ -2,7 +2,7 @@
 This tutorial will guide you train your own super vision model. The default configure will take more than 3GB GPU RAM, so make batch size smaller or larger according to your GPU RAM size.
 
 * Normally, smaller batch_size means more noise in gradient, and maybe a smaller learning rate is needed.
-* If you want to still use a large batch with not enough RAM, You can set ```update_period=2``` and ```batch_size=128``` if you do not have enough RAM, this means the parameter update is done every 2 batches, which is equivalent to ```batch_size=256```
+* If you want to still use a large batch with not enough RAM, You can set ```update_period=2``` and ```batch_size=128```, this means the parameter update is done every 2 batches, which is equivalent to ```batch_size=256```
 
 ### 0.Before you start
 Make sure you have downloaded the ImageNet training data. Resize the picture into size 256 * 256 *3 for later we will crop random 227 * 227 * 3 image while training.
