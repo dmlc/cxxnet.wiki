@@ -50,13 +50,19 @@ print_step = 100
 #### Set round of training
 There are two field handle training round together: _**num_round**_ and _**max_round**_
 * _**num_round**_ is used for number of round to train
-* _**max_round**_ is used for maximum number of round to train
+* _**max_round**_ is used for maximum number of round to train from now on
 ```bash
 num_round = 15
 max_round = 15
 ```
 This configuration will  make cxxnet train for 15 round on the training data.
 
+More example, 
+```bash
+num_round = 50
+max_round = 2
+```
+If we have a model trained 40 rounds, then use this configuration continue to train, cxxnet will stop at the 42 round.
 
 =
 #### Saving model and continue training
