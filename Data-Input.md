@@ -29,9 +29,6 @@ iter = end
 **Data Iterator Setting**
 * [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
 
-**Preprocessing options**
-* [Preprocessing](https://github.com/antinucleon/cxxnet/wiki/Data-Input#preprocessing-options)
-
 **Iterations**
 * [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
 * [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
@@ -84,6 +81,7 @@ image_mean = "img_mean.bin"
 * **rand_mirror** set 1 for random mirroring the **training data**
 * **divideby** normalize the data by dividing a value
 * **image_mean** normalize the data by minus the mean of all image. The value is the path of the mean image file. If the file doesn't exist, cxxnet will generate one. 
+
 ##### Image Iterator
 * Required fields
 ```bash
