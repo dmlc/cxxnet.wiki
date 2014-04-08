@@ -1,8 +1,16 @@
 #### Introduction
 This page will introduce layers supported by cxxnet, including
-[Flatten Layer]() [Fully Connection Layer]() [Drop Connection Layer]()
+* [Flatten Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#flatten-layer) 
+* [Fully Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#fully-connection-layer) 
+* [Drop Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#drop-connection-layer)
 
-
+=
+* [Rectified Linear Layer]()
+* [Tanh Layer]()
+* [Sigmoid Layer]()
+* [Soft Plus Layer]()
+* [Dropout Layer]()
+* [Softmax Layer]()
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
 
@@ -34,29 +42,41 @@ We provide common active layers including _Softmax_ , _Rectified Linear_ , _Sigm
 layer[ from_num -> to_num ] = layer_type:nick
 ``` 
 
+=
+###### Rectified Linear
 * **Rectified Linear** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[4->5] = relu:rl3
 ```
+
+###### Tanh
 * **Tanh** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[2->3] = tanh:th2
 ```
+
+###### Soft Plus
 * **Soft Plus** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[2->3] = softplus:sp2
 ```
+
+###### Dropout
 * **Dropout** Layer need to set _to_num_ equal the _from_num_, eg
 ```bash
 layer[3->3] = dropout:dp
   threshold = 0.5
 ```
 * **threshold** is the threshold to abandon an edge.
+
+###### Softmax
+
 * **Softmax** Layer need to set _to_num_ equal the _from_num_, eg
 ```bash
 layer[5->5] = softmax:sm
 ```
 
+=
 #### Convolution Layer
 Our convolution implementation is fastest so far. And it is extremely easy to use. The configuration looks like
 ```bash
