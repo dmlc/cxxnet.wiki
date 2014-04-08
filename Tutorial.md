@@ -1,4 +1,4 @@
-## Introduction
+
 This tutorial will show you how to use cxxnet train a feed forward neural network, then show you how to modify the feed forward network to a simple convolution neural network.
 
 ### Feed Forward Example
