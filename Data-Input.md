@@ -35,28 +35,13 @@ iter = end
 **Iterations**
 * [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
 * [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
-* [Image](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-iterator)
-* [Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-binary-iterator)
-
+* [Image/Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image/image-binary-iterator)
 =
 ##### MNIST/CIFAR Preprocessing Options
 ```bash
 shuffle = 1
 ```
 * **shuffle** set 1 to shuffle the **training data**. 
-
-
-##### Image/Image Binary Preprocessing Option
-```bash
-rand_crop = 1
-rand_mirror = 1
-divideby = 256
-image_mean = "img_mean.bin"
-```
-* **rand_crop** set 1 for cropping image to a larger space
-* **rand_mirror** set 1 for random mirroring the **training data**
-* **divideby** normalize the data by dividing a value
-* **image_mean** normalize the data by minus the mean of all image. The value is the path of the mean image file. If the file doesn't exist, cxxnet will generate one. 
 
 =
 ##### MNIST Iterator
@@ -84,6 +69,20 @@ batch5 = 0
 * **test** , **batch1** , **batch2** , **batch3** , **batch4** , **batch5** , is binary variable to choose which batch file to be used.
 
 =
+##### Image/Image Binary Iterator
+There are two ways to load images, image iterator that takes list of images in the disk, and image binary iterator that reads images from a packed binary file. Usually, I/O is a bottle neck, and image binary iterator makes training faster. However, we also provide image iterator for convenience
+
+* Preprocessing Option for Image/Image Binary
+```bash
+rand_crop = 1
+rand_mirror = 1
+divideby = 256
+image_mean = "img_mean.bin"
+```
+* **rand_crop** set 1 for cropping image to a larger space
+* **rand_mirror** set 1 for random mirroring the **training data**
+* **divideby** normalize the data by dividing a value
+* **image_mean** normalize the data by minus the mean of all image. The value is the path of the mean image file. If the file doesn't exist, cxxnet will generate one. 
 ##### Image Iterator
 * Required fields
 ```bash
@@ -109,7 +108,6 @@ A valid image list file is like the following (NO header):
  
 * **image_root** is the path to the folder contains files in the image list file.
 
-=
 ##### Image binary iterator
 Image binary iterator aims to reduce to IO cost in random seek. It is especially useful when deal with large amount for data like in ImageNet.
 * Required field
