@@ -87,7 +87,7 @@ image_root = path to the image folder
 ###### Image list file
 The **image_list** is a formatted file. The format is 
 ```c++
-image_index\tlabel\tfile_name
+image_index \t label \t file_name
 ```
 
 A valid image list file is like the following (NO header):
