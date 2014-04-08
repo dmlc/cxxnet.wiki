@@ -1,11 +1,11 @@
 This is the documentation for cxxnet, a fast and short implementation for neural network in CPU/GPU
-ADD introduction
 
 ### Getting started
 * Read [Tutorial](tutorial) to get started, play cxxnet on MNIST, run a feed forward neural network and convolution neural network in 3 minutes!
 
 =
 ### Parameter Setting
+To understand more about cxxnet setting, this section will introduce all parameters of cxxnet and the effect of parameters. In general, cxxnet configuration file contains 4 parts: global setting for general running setting, data iterator for IO setting, updater for learning setting and layers setting for network configuration setting.
 
 #### [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
 * [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
