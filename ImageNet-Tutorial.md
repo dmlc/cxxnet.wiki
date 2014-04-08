@@ -16,4 +16,5 @@ To generate binary image, you need to use *im2bin* in the tool folder. The im2bi
 ### 3.Set correct configuration file
 Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
 
+### Acknowledgement
  
