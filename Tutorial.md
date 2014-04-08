@@ -98,11 +98,17 @@ Then you will get a nearly 98% correct result in just several seconds.
 #### Do prediction
 Add these info in the configure file _MNIST.conf_
 ```bash
-task = predict
-model_in = ./models/0014.model
+# Data iterator setting
 pred = pred.txt
+iter = mnist
+    path_img = "./data/t10k-images-idx3-ubyte.gz"
+    path_label = "./data/t10k-labels-idx1-ubyte.gz"
+iter = end
+# Global Setting
+task = pred
+model_in = ./models/0014.model
 ```
-Then change eval iter to point the data you want to predict, 
+
 run
 ```bash
 ../../bin/cxxnet MNIST.conf
@@ -128,6 +134,7 @@ Reference configuration example [MNIST_CONV.conf](https://github.com/antinucleon
 Use convolution layer is easy in cxxnet. Based on previous configuration, make the following changes
 * Data Iterator, set `input_flat = 0` to make input in 3D: (1,28,28)
 ```bash
+# Data iterator setting
 data = train
 iter = mnist
     path_img = "./data/train-images-idx3-ubyte.gz"
@@ -146,6 +153,7 @@ iter = end
 ```
 * Update a convolution network structure
 ```bash
+# Network structure setting
 netconfig=start
 layer[0->1] = conv:cv1
   kernel_size = 3
