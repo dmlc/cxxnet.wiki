@@ -5,6 +5,24 @@ netconfig = start
 layer[from->to] = layer_type:nick
 netconfig = end
 ```
+* **from** is an integer, 0 means input data 
+* **to** is an integer, max integer in layer configuration part is the output.
+* **layer_type** is described below 
+* _nick_ is an optional
+
+
+Global setting can be override in the layer configuration, eg
+```bash
+random_type = gaussian
+netconfig = start
+layer[0->1] = fullc:fc1
+  nhidden = 50
+  random_type = xavier
+netconfig = end
+```
+Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
+
+
 This page will introduce layers supported by cxxnet, including
 
 =
@@ -32,11 +50,6 @@ This page will introduce layers supported by cxxnet, including
 =
 **Normalization Layer**
 * [Local Response Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#local-response-normalization)
-
-
-=
-**Local Setting**
-* [Local Setting to Override Gloabal Setting](https://github.com/antinucleon/cxxnet/wiki/Layers#override-global-setting)
 
 
 =
@@ -167,14 +180,3 @@ layer[3->4] = lrn
 * **local_size** change the nearby kernel size to be evaluated 
 * **alpha, beta and knorm** is normalization param.
 
-#### Override global setting
-Global setting can be override in the layer, eg
-```bash
-random_type = gaussian
-netconfig = start
-layer[0->1] = fullc:fc1
-  nhidden = 50
-  random_type = xavier
-netconfig = end
-```
-Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
