@@ -12,6 +12,15 @@ This page will introduce layers supported by cxxnet, including
 * [Dropout Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#dropout)
 * [Softmax Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#softmax)
 
+=
+* [Convolution Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#convolution-layer)
+* [Max Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#max-pooling)
+* [Sum Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#sum-pooling)
+* [Average Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#average-pooling)
+
+=
+* [Local Response Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#local-response-normalization)
+
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
 
@@ -100,18 +109,25 @@ layer[0->1] = conv
 #### Pooling Layer
 Currectly we provide 3 Pooling methods: _Sum Pooling_ , _Max Pooling_ and _Average Pooling_ .
 All pooling layers shared same option kinds _stride_ and _kernel_size_
+
+
+###### Sum Pooling
 * **Sum Pooling** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[4->5] = sum_pooling
   kernel_size = 3
   stride = 2
 ```
+
+###### Max Pooling
 * **Max Pooling** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[4->5] = max_pooling
   kernel_size = 3
   stride = 2
 ```
+
+###### Average Pooling
 * **Average Pooling** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[4->5] = avg_pooling
@@ -121,6 +137,7 @@ layer[4->5] = avg_pooling
 
 #### Normalization Layer
 Currently we provide Local Response Normalization for convolution layer. LRN normalize the response of nearby kernels. Details can be found in the Alex's paper.
+###### Local Response Normalization
 ```bash
 layer[3->4] = lrn
   local_size = 5
