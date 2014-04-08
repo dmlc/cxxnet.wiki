@@ -5,12 +5,13 @@ This page will introduce layers supported by cxxnet, including
 * [Drop Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#drop-connection-layer)
 
 =
-* [Rectified Linear Layer]()
-* [Tanh Layer]()
-* [Sigmoid Layer]()
-* [Soft Plus Layer]()
-* [Dropout Layer]()
-* [Softmax Layer]()
+* [Rectified Linear Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#rectified-linear)
+* [Tanh Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#tanh)
+* [Sigmoid Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#sigmoid)
+* [Soft Plus Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#soft-plus)
+* [Dropout Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#dropout)
+* [Softmax Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#softmax)
+
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
 
@@ -53,6 +54,12 @@ layer[4->5] = relu:rl3
 * **Tanh** need to set _to_num_ different to the _from_num_ , eg
 ```bash
 layer[2->3] = tanh:th2
+```
+
+###### Sigmoid 
+* **Sigmoid** need to set _to_num_ different to the _from_num_ , eg
+```bash
+layer[2->3] = sigmoid:sg2
 ```
 
 ###### Soft Plus
