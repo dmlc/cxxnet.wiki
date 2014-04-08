@@ -1,11 +1,10 @@
-
 This tutorial will show you how to use cxxnet train a feed forward neural network, then show you how to modify the feed forward network to a simple convolution neural network.
 
 ### Feed Forward Example
 ===
-#### Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf)
+#### Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST.conf)
 ### Before you start
-* Download the [MNIST](http://yann.lecun.com/exdb/mnist/) dataset, keep the gz files and don't decompress it
+* Run the command `python run.py MNIST.conf` in the folder `example/MNIST/` to get data. 
 
 ### Setup data iterator configuration 
 cxxnet use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
@@ -15,8 +14,8 @@ Here is an example for MNIST
 ```bash
 data = train
 iter = mnist
-    path_img = "../data/mnist/train-images-idx3-ubyte.gz"
-    path_label = "../data/mnist/train-labels-idx1-ubyte.gz"
+    path_img = "./data/train-images-idx3-ubyte.gz"
+    path_label = "./data/train-labels-idx1-ubyte.gz"
     shuffle = 1
 iter = end
 ```
@@ -25,8 +24,8 @@ iter = end
 ```bash
 eval = test
 iter = mnist
-    path_img = "../data/mnist/t10k-images-idx3-ubyte.gz"
-    path_label = "../data/mnist/t10k-labels-idx1-ubyte.gz"
+    path_img = "./data/t10k-images-idx3-ubyte.gz"
+    path_label = "./data/t10k-labels-idx1-ubyte.gz"
 iter = end
 ```
 #### Setup network structure
@@ -79,7 +78,11 @@ metric = error
 Make a folder named _"models"_ for saving the training model in the same folder you calling cxxnet_learner  
 Then just run
 ```bash
-cxxnet_learner ./example/MNIST.conf
+../../cxxnet_learner ./MNIST.conf
+```
+or
+```bash
+python run.py ./MNIST.conf
 ```
 Then you will get a nearly 98% correct result in just several seconds.
 #### Do prediction
@@ -92,19 +95,31 @@ pred = pred.txt
 Then change eval iter to point the data you want to predict, 
 run
 ```bash
-cxxnet_learner ./example/MNIST.conf
+../../cxxnet_learner MNIST.conf
 ```
 The prediction result will be stored in the pred.txt
 
+### Continue Training
+===
+#### Reference configuration example [MNIST_continue.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_continue.conf)
+Now we get a model file `models/0014.model`. 
+Add these configuration into the original configuration file:
+```bash
+max_round = 3
+continue = 1
+model_in = ./models/0014.model
+```
+Then run `../../cxxnet_learner MNIST.conf` or 'python run.sh MNIST_continue.conf', it will continue train extra 3 round based on previous model
 ### Convolution Example
 ===
+#### Reference configuration example [MNIST_CONV.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_CONV.conf)
 Use convolution layer is easy in cxxnet. Based on previous configuration, make the following changes
 * Data Iterator, set `input_flat = 0` to make input in 3D: (1,28,28)
 ```bash
 data = train
 iter = mnist
-    path_img = "../data/mnist/train-images-idx3-ubyte.gz"
-    path_label = "../data/mnist/train-labels-idx1-ubyte.gz"
+    path_img = "./data/train-images-idx3-ubyte.gz"
+    path_label = "./data/train-labels-idx1-ubyte.gz"
     input_flat = 0
     shuffle = 1
 iter = end
@@ -112,8 +127,8 @@ iter = end
 eval = test
 iter = mnist
     input_flat = 0
-    path_img = "../data/mnist/t10k-images-idx3-ubyte.gz"
-    path_label = "../data/mnist/t10k-labels-idx1-ubyte.gz"
+    path_img = "./data/t10k-images-idx3-ubyte.gz"
+    path_label = "./data/t10k-labels-idx1-ubyte.gz"
 iter = end
 
 ```
@@ -153,6 +168,10 @@ dev = gpu
 ```
 * Then run
 ```bash
-cxxnet_learner ./example/MNIST.conf
+../../cxxnet_learner ./MNIST_CONV.conf
+```
+or 
+```bash
+python run.py ./MNIST_CONV.conf
 ```
 You will get a result near 99% in a few seconds.
