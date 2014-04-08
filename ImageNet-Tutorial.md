@@ -2,7 +2,7 @@
 This tutorial will guide you train your own super vision model. The default configure will take more than 3GB GPU RAM, so make batch size smaller or larger according to your GPU RAM size.
  
 ### 0.Before you start
-Make sure you have downloaded the ImageNet training data. Resize the picture into size 256 * 258 *3 for later we will crop random 227 * 227 * 3 image while training.
+Make sure you have downloaded the ImageNet training data. Resize the picture into size 256 * 256 *3 for later we will crop random 227 * 227 * 3 image while training.
 
 ### 1.Make the image list
 After you get the data, you need to make a [image list file](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file) first. 
@@ -30,7 +30,7 @@ To generate binary image, you need to use *im2bin* in the tool folder. The im2bi
 
 A sample command:
 ```bash
-im2bin ./train.lst ./resized_images/ TRAIN.BIN
+im2bin ./train.lst ./resized256_images/ TRAIN.BIN
 ```
 ### 3.Set correct configuration file
 Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
