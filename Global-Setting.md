@@ -72,11 +72,15 @@ save_model = 2
 model_dir = path_of_dir_to_save_model
 ```
 * In default, this field is 1, means cxxnet will save a model in every round
-* To continue a training process, you need to set these field correctly
-```bash
-continue_training = 1
+* To continue a training process, you need to set model_in as the input snapshot you want to continue from
+```conf
 model_in = path of model file
 ```
+* Alternatively, if you save model every round(save_model=1), then you can use option continue, cxxnet will automatically search the lastest model and start from that model
+```conf
+continue = 1
+```
+
 
 =
 #### Prediction
