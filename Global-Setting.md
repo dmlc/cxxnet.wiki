@@ -1,10 +1,10 @@
 #### Introduction
 This page will introduce global setting in cxxnet, including:
-* [Device Selection]()
-* [Printing Control]()
-* [Training Round]()
-* [Saving Model and Continue Training]()
-* [Prediction]() 
+* [Device Selection](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
+* [Printing Control](https://github.com/antinucleon/cxxnet/wiki/Global-Setting#print-information)
+* [Training Round](https://github.com/antinucleon/cxxnet/wiki/Global-Setting#set-round-of-training)
+* [Saving Model and Continue Training](https://github.com/antinucleon/cxxnet/wiki/Global-Setting#saving-model-and-continue-training)
+* [Prediction](https://github.com/antinucleon/cxxnet/wiki/Global-Setting#prediction) 
 
 
 =
@@ -12,6 +12,8 @@ This page will introduce global setting in cxxnet, including:
 Global setting is to set parameters which is used globally. Global setting parameters are in any sectiions outside netconfig and iter. To understand better, you may find compare to the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) can be helpful.
 
 Indeed you can set any parameter in the global area. Local setting has higher privilege and is able to override the global setting if they are in same name. 
+
+=
 #### Set working hardware
 * To use CPU, set the field
 ```bash
