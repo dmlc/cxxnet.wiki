@@ -27,7 +27,7 @@ Global setting can be override in the layer configuration, eg
 # global setting
 random_type = gaussian
 netconfig = start
-lr:eta = 0.1
+eta = 0.1
 layer[0->1] = fullc:fc1
   # local setting start
   nhidden = 50
