@@ -14,6 +14,14 @@ Global setting is to set parameters which is used globally. Global setting param
 Indeed you can set any parameter in the global area. Local setting has higher privilege and is able to override the global setting if they are in same name. 
 
 =
+#### Set Global Setting via Command Line
+* Besides setting parameters via config file, cxxnet also support set parameters via command line. The syntax is like:
+```bash
+cxxnet_learner config.conf dev=gpu
+```
+Then the program will run in gpu mode. The settings in command line will override settings in config file, this allows easy change of parameters via command line if you want to quick try different kinds of options.
+
+=
 #### Set working hardware
 * To use CPU, set the field
 ```bash
