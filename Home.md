@@ -1,4 +1,4 @@
-This is the documentation for cxxnet, a fast and short implementation for neural network in CPU/GPU
+This is the documentation for cxxnet, a short and fast implementation for neural network in CPU/GPU
 
 ### Getting started
 * Read [Tutorial](tutorial) to get started, play cxxnet on MNIST, run a feed forward neural network and convolution neural network in 3 minutes!
