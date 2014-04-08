@@ -36,6 +36,8 @@ This page will introduce layers supported by cxxnet, including
 =
 **Local Setting**
 * [Local Setting to Override Gloabal Setting](https://github.com/antinucleon/cxxnet/wiki/Layers#override-global-setting)
+
+
 =
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
