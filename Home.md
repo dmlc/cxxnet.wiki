@@ -23,4 +23,7 @@ This is the documentation for cxxnet, a fast and short implementation for neural
  How to set parameters for normalization layer in the neural network
 
 ### Code Layout
-
+* core: core implementation of layers and updaters of neural net
+* nnet: implementation of network that connects layers and updaters together
+* io: handles data input and preprecessing
+* utils: some utils to help simple tasks
