@@ -177,4 +177,3 @@ layer[0->1] = fullc:fc1
 netconfig = end
 ```
 Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
-```
