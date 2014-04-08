@@ -1,23 +1,10 @@
 #### Introduction
 This page will introduce data input method in cxxnet. cxxnet use data iterator to provide data to the neural network.  Iterator do some preprocessing and generate batch for the neural network.
 
-=
-
-**Data Iterator Setting**
-* [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
-
-**Preprocessing options**
-* [Preprocessing](https://github.com/antinucleon/cxxnet/wiki/Data-Input#preprocessing-options)
-
-**Iterations**
-* [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
-* [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
-* [Image](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-iterator)
-* [Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-binary-iterator)
-
-=
-##### Data Iterator
-* We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image. To boost performance, we provide thread buffer for loading. We recommend you use thread buffer in all cases to avoid IO bottle neck.
+* We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image.
+* To boost performance, we provide thread buffer for loading. 
+  - Putting threadbuffer iterator after input iterator will open an independent thread to fetch from the input, this allows parallel of learning process and data fetching.
+  - We recommend you use thread buffer in all cases to avoid IO bottle neck.
 
 Declarer the iterator in the form
 ```bash
@@ -37,6 +24,19 @@ options 2 =
 iter = threadbuffer
 iter = end
 ``` 
+=
+
+**Data Iterator Setting**
+* [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
+
+**Preprocessing options**
+* [Preprocessing](https://github.com/antinucleon/cxxnet/wiki/Data-Input#preprocessing-options)
+
+**Iterations**
+* [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
+* [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
+* [Image](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-iterator)
+* [Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-binary-iterator)
 
 =
 ##### MNIST/CIFAR Preprocessing Options
