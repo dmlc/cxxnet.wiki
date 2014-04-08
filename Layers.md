@@ -21,19 +21,25 @@ random_type = xavier
 ````
 
 
+
 Global setting can be override in the layer configuration, eg
 ```bash
+# global setting
 random_type = gaussian
 netconfig = start
 lr:eta = 0.1
 layer[0->1] = fullc:fc1
+  # local setting start
   nhidden = 50
   random_type = xavier
+  # local setting end 
 layer[1->2] = relu
 layer[2-3] = fullc
+  # local setting start
   nhidden = 6
   init_sigma = 0.005
-  lr:eta = 0.2
+  wmat:lr = 0.2
+  # local setting end
 netconfig = end
 ```
 By using this configuration, the `fc1` layer will use Xavier method to do initialization, fully connection layer without nick will use Gaussian random number with `mu=0`, `sigma=0.005` to do initialization. Meanwhile fully connection layer without nick will use a learning rate different with global.
