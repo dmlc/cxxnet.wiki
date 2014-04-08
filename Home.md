@@ -7,7 +7,7 @@ This is the documentation for cxxnet, a fast and short implementation for neural
 ### Parameter Setting
 
 #### Global Setting
-* [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#global-setting)
+* [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
  How to set global parameters for neural network
 
 #### [Data Input Setting](https://github.com/antinucleon/cxxnet/wiki/Data-Input)
@@ -15,7 +15,7 @@ This is the documentation for cxxnet, a fast and short implementation for neural
  How to set data iterator for your own experiment on [MNIST](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator), [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator), [images](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-iterator) and [image binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-binary-iterator).
 
 #### Updater Setting
-* [Updater](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#updater)
+* [Updater](https://github.com/antinucleon/cxxnet/wiki/Updater)
  How to set hyper-parameters for learning procedure
 
 #### [Layer Setting](https://github.com/antinucleon/cxxnet/wiki/Layers)
