@@ -4,7 +4,7 @@ This tutorial will show you how to use cxxnet train a feed forward neural networ
 ===
 Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST.conf)
 ### Before you start
-* Run the command `python run.py MNIST.conf` in the folder `example/MNIST/` to get data. 
+* Run the command `./run.sh MNIST.conf` in the folder `example/MNIST/` to get data. 
 
 ### Setup data iterator configuration 
 cxxnet use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
@@ -82,7 +82,7 @@ Then just run
 ```
 or
 ```bash
-python run.py ./MNIST.conf
+./run.sh ./MNIST.conf
 ```
 Then you will get a nearly 98% correct result in just several seconds.
 #### Do prediction
@@ -108,7 +108,7 @@ Add these configuration into the original configuration file:
 max_round = 3
 model_in = ./models/0014.model
 ```
-Then run `../../cxxnet_learner MNIST.conf` or 'python run.sh MNIST_continue.conf', it will continue train extra 3 round based on previous model
+Then run `../../cxxnet_learner MNIST.conf` or './run.sh MNIST_continue.conf', it will continue train extra 3 round based on previous model
 If use `continue=1` instead of `model_in`, cxxnet will search the model folder and use the model file with largest number.
 
 ### Convolution Example
@@ -173,6 +173,6 @@ dev = gpu
 ```
 or 
 ```bash
-python run.py ./MNIST_CONV.conf
+./run.sh ./MNIST_CONV.conf
 ```
 You will get a result near 99% in a few seconds.
