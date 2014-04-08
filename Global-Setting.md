@@ -35,7 +35,7 @@ We can also set specific device(say device 1) by using
 ```bash
 dev = gpu:1
 ```
-
+In default, it is `dev=gpu`
 =
 #### Print information
 * To print training error evaluation, just set this field to 1
@@ -88,7 +88,7 @@ model_in = path of model file
 ```conf
 continue = 1
 ```
-
+In default, if neither of the two value is set, cxxnet will start training from start.
 
 =
 #### Prediction
