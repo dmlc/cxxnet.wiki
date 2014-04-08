@@ -25,10 +25,6 @@ iter = threadbuffer
 iter = end
 ``` 
 =
-
-**Data Iterator Setting**
-* [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
-
 **Iterations**
 * [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
 * [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
