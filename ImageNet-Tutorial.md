@@ -40,4 +40,12 @@ cxxnet_learner ./Alex.conf 2>eval.log'
 ```
 You can save the evaluation result into the file `eval.log` 
 
+Acknowledge Caffe provided a sample configuration script.
+
+Reference:
+
+Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "ImageNet Classification with Deep Convolutional Neural Networks." NIPS. Vol. 1. No. 2. 2012.
+
+
+
  
