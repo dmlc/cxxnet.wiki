@@ -25,7 +25,7 @@ iter = threadbuffer
 iter = end
 ``` 
 =
-**Iterations**
+**Iterators**
 * [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
 * [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
 * [Image and Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-and-image-binary-iterator)
