@@ -1,4 +1,9 @@
 #### Introduction
+All layer configuration comes into 
+```bash
+netconfig = start
+netconfig = end
+```
 This page will introduce layers supported by cxxnet, including
 
 =
@@ -154,3 +159,15 @@ layer[3->4] = lrn
 ``` 
 * **local_size** change the nearby kernel size to be evaluated 
 * **alpha, beta and knorm** is normalization param.
+
+#### Override global setting
+Global setting can be override in the layer, eg
+```bash
+random_type = gaussian
+netconfig = start
+layer[0->1] = fullc:fc1
+  nhidden = 50
+  random_type = xavier
+netconfig = end
+Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
+```
