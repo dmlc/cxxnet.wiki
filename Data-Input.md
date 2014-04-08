@@ -42,7 +42,7 @@ iter = end
 ```bash
 shuffle = 1
 ```
-* **shuffle** set 1 to shuffle the **training data**. **shuffle only works on 
+* **shuffle** set 1 to shuffle the **training data**. 
 
 
 ##### Image/Image Binary Preprocessing Option
