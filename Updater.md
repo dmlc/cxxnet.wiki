@@ -1,5 +1,5 @@
-####
-Introduction this page introduce updater setting for cxxnet
+#### Introduction 
+this page introduce updater setting for cxxnet
 
 * [General SGD Updater]()
 * [Constant Learning Rate Scheduling]()
