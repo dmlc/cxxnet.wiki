@@ -51,7 +51,7 @@ step = 1000
 ```
 * **start_epoch** start learning rate scheduling after epoch
 * **minimum_lr** minimum of learning rate
-* **gamma** learning decay param, detail is [here]()
+* **gamma** learning decay param
 
 
 #### Poly Decay
@@ -72,6 +72,6 @@ step = 1000
 ```
 * **start_epoch** start learning rate scheduling after epoch
 * **minimum_lr** minimum of learning rate
-* **gamma** learning decay param, detail is [here]()
-* **alpha** learning decay param, detail is [here]()
+* **gamma** learning decay param
+* **alpha** learning decay param
 
