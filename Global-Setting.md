@@ -36,6 +36,7 @@ We can also set specific device(say device 1) by using
 dev = gpu:1
 ```
 In default, it is `dev=gpu`
+
 =
 #### Print information
 * To print training error evaluation, just set this field to 1
