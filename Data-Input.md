@@ -56,7 +56,7 @@ image_mean = "img_mean.bin"
 ##### MNIST Iterator
 * Required fields
 ```bash
-path_img = path to sz file of image
+path_img = path to gz file of image
 path_label = path to gz file of label
 input_flat = 1
 ```
