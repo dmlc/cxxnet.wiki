@@ -4,17 +4,19 @@ This page will introduce data input method in cxxnet
 =
 
 **General Data Iterator Setting**
-* [General]()
+* [General](https://github.com/antinucleon/cxxnet/wiki/Data-Input#data-iterator)
+
 **Preprocessing options**
-* [Preprocessing]()
+* [Preprocessing](https://github.com/antinucleon/cxxnet/wiki/Data-Input#preprocessing-options)
+
 **Iterations**
-* [MNSIT]()
-* [CIFAR]()
-* [Image]()
-* [Image Binary]()
+* [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
+* [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
+* [Image](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-iterator)
+* [Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-binary-iterator)
 
 =
-#### Data Iterator
+##### Data Iterator
 * We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image. To boost performance, we provide thread buffer for loading. 
 Declarer the iterator in the form
 ```bash
@@ -24,7 +26,7 @@ options 2 =
 ...
 iter = end
 ``` 
-* The basic iterator type is **mnist** , **spfeat** , **cifar** , **image** , **imgbin**
+* The basic iterator type is **mnist** , **cifar** , **image** , **imgbin**
 * To use thread buffer, declare in this form
 ```bash
 iter = iterator_type
