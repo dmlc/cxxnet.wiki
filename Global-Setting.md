@@ -69,13 +69,13 @@ If we have a model trained 40 rounds, then use this configuration continue to tr
 * To save model while training round, set this field to saving frequent(a number)
 ```bash
 save_model = 2
-name_model_dir = path_of_dir_to_save_model
+model_dir = path_of_dir_to_save_model
 ```
 * In default, this field is 1, means cxxnet will save a model in every round
 * To continue a training process, you need to set these field correctly
 ```bash
 continue_training = 1
-name_model_in = path of model file
+model_in = path of model file
 ```
 
 =
