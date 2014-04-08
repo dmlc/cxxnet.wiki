@@ -8,13 +8,13 @@ This is the documentation for cxxnet, a short and fast implementation for neural
 To understand more about cxxnet setting, this section will introduce all parameters of cxxnet and the effect of parameters. In general, cxxnet configuration file contains 4 kinds of configurations in a single file: 
 
 * [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
- - How to set global parameters for neural network, related to device selection, running control.
+ - Set global parameters for neural network, related to device selection, running control.
 * [Data Input Setting](https://github.com/antinucleon/cxxnet/wiki/Data-Input)
-  - How to set input data configurations.
+  - Set input data configurations.
 * [Updater Setting](https://github.com/antinucleon/cxxnet/wiki/Updater)
- -  How to set parameters(learning rate, momentum) for learning procedure
+ -  Set parameters(learning rate, momentum) for learning procedure
 * [Layer Setting](https://github.com/antinucleon/cxxnet/wiki/Layers)
-  - How to configure network, and setup each layers.
+  - Configure network, and setup each layers.
 
 =
 ### Guide to train ImageNet
