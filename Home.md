@@ -7,27 +7,14 @@ This is the documentation for cxxnet, a fast and short implementation for neural
 ### Parameter Setting
 To understand more about cxxnet setting, this section will introduce all parameters of cxxnet and the effect of parameters. In general, cxxnet configuration file contains 4 parts: global setting for general running setting, data iterator for IO setting, updater for learning setting and layers setting for network configuration setting.
 
-#### [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
-* How to set global parameters for neural network, related to device selection, running control.
-
-#### [Data Input Setting](https://github.com/antinucleon/cxxnet/wiki/Data-Input)
-* How to set input data configurations.
-
-#### [Updater Setting](https://github.com/antinucleon/cxxnet/wiki/Updater)
-*  How to set parameters(learning rate, momentum) for learning procedure
-
-#### [Layer Setting](https://github.com/antinucleon/cxxnet/wiki/Layers)
-* [Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#connection-layer)
- How to set parameters for layer connect the neural network
-* [Activation Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#activation-layer)
- How to set activation layer in the neural network
-* [Convolution Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#convolution-layer)
- How to set parameters for conv layer in the neural network
-* [Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#pooling-layer)
- How to set parameters for pooling layer in the neural network
-* [Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#normalization-layer)
- How to set parameters for normalization layer in the neural network
-
+* [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
+ - How to set global parameters for neural network, related to device selection, running control.
+* [Data Input Setting](https://github.com/antinucleon/cxxnet/wiki/Data-Input)
+  - How to set input data configurations.
+* [Updater Setting](https://github.com/antinucleon/cxxnet/wiki/Updater)
+ -  How to set parameters(learning rate, momentum) for learning procedure
+* [Layer Setting](https://github.com/antinucleon/cxxnet/wiki/Layers)
+  - How to configure network, and setup each layers.
 
 =
 ### Code Layout
