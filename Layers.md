@@ -10,16 +10,35 @@ netconfig = end
 * **layer_type** is described below 
 * _nick_ is an optional
 
+Layers contains weight ( _Connection Layers_, _Convolution Layers_ ) require random weight initialization. By default it is using this configuration globally:
+```bash
+random_type = gaussian
+init_sigma = 0.01
+```
+We extra provide Xavier initialization method, by using the cofiguration
+```bash
+random_type = xavier
+````
+
 
 Global setting can be override in the layer configuration, eg
 ```bash
 random_type = gaussian
 netconfig = start
+lr:eta = 0.1
 layer[0->1] = fullc:fc1
   nhidden = 50
   random_type = xavier
+layer[1->2] = relu
+layer[2-3] = fullc
+  nhidden = 6
+  init_sigma = 0.005
+  lr:eta = 0.2
 netconfig = end
 ```
+By using this configuration, the `fc1` layer will use Xavier method to do initialization, fully connection layer without nick will use Gaussian random number with `mu=0`, `sigma=0.005` to do initialization. Meanwhile fully connection layer without nick will use a learning rate different with global.
+
+
 Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
 
 
