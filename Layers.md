@@ -2,6 +2,7 @@
 All layer configuration comes into 
 ```bash
 netconfig = start
+layer[from->to] = layer_type:nick
 netconfig = end
 ```
 This page will introduce layers supported by cxxnet, including
