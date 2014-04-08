@@ -12,6 +12,7 @@ Reference configuration example [MNIST.conf]
 cxxnet use iterator to provide data batch to the network trainer. First we need to set the data type (_eval_ or _data_). Then we need to specify iterator type (_mnist_, _cifar_, _image_, _imgbin_, etc). Then set some attribute to the iterator including shuffle, file path and so on. 
 Here is an example for MNIST
 #### Setup training iterator
+This part is about [**Data Iterator**](https://github.com/antinucleon/cxxnet/wiki/Data-Input) setting
 * Change _**path_image**_ to the path of training image file, change _**path_label**_  to the path of training label file you download just now
 ```bash
 data = train
@@ -31,6 +32,7 @@ iter = mnist
 iter = end
 ```
 #### Setup network structure
+This part is about [**Layer Setting**](https://github.com/antinucleon/cxxnet/wiki/Layers)
 Network structure start with declaration _"netconfig=start"_ and end with _"netconfig=end"_. They layer is declared in the format _"**layer[** from_num **->** to_num **]** = **layer_type**:nick"_ Then comes the parameters of the layer.
 Here is an example for MNIST
 ```bash
@@ -53,6 +55,7 @@ input_shape = 1,1,784
 batch_size = 100
 ```
 #### Setup global parameters
+This part is about [**Global Setting**](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
 Global parameters are used for setting the trainer behavior. In this example, we use the following configuration. 
 ```bash
 dev = cpu
@@ -65,6 +68,7 @@ random_type = gaussian
 First set working device **dev** ( _cpu_ or _gpu_ ); frequent to save mode **save_model** ; training round **num_round** and **max_round** and whether to print training set evaluation **train_eval**. The **random_type** defines weight initialization method. We provides ( _gaussian_ method and _xavier_ method)
 
 #### Setup learning parameters
+This part is about [**Updater Setting**](https://github.com/antinucleon/cxxnet/wiki/Updater)
 learning parameter change the updater behavior. _eta_ is known as learning rate, and _wd_ is known as weight decay. And _momentum_ will help train faster.
 ```bash
 eta = 0.1
@@ -80,7 +84,7 @@ metric = error
 Make a folder named _"models"_ for saving the training model in the same folder you calling cxxnet_learner  
 Then just run
 ```bash
-../../cxxnet_learner ./MNIST.conf
+../../bin/cxxnet ./MNIST.conf
 ```
 or
 ```bash
@@ -97,7 +101,7 @@ pred = pred.txt
 Then change eval iter to point the data you want to predict, 
 run
 ```bash
-../../cxxnet_learner MNIST.conf
+../../bin/cxxnet MNIST.conf
 ```
 The prediction result will be stored in the pred.txt
 
@@ -110,7 +114,7 @@ Add these configuration into the original configuration file:
 max_round = 3
 model_in = ./models/0014.model
 ```
-Then run `../../cxxnet_learner MNIST.conf`, it will continue train extra 3 round based on previous model.
+Then run `../../bin/cxxnet MNIST.conf`, it will continue train extra 3 round based on previous model.
 If use `continue=1` instead of `model_in`, cxxnet will search the model folder and use the model file with largest number.
 
 ### Convolution Example
@@ -172,7 +176,7 @@ dev = gpu
 ```
 * Then run
 ```bash
-../../cxxnet_learner ./MNIST_CONV.conf
+../../bin/cxxnet ./MNIST_CONV.conf
 ```
 or 
 ```bash
