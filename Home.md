@@ -4,7 +4,7 @@ This is the documentation for cxxnet, the fastest and easiest implementation for
 * Read [Tutorial](tutorial) to get started, play cxxnet on MNIST, run a feed forward neural network and convolution neural network in 3 minutes!
 
 
-### Building your own neural network 
+### Parameter Setting
 * [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#global-setting)
  How to set global parameters for neural network
 * [Data Iterator](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#data-iterator)
@@ -21,4 +21,6 @@ This is the documentation for cxxnet, the fastest and easiest implementation for
  How to set parameters for pooling layer in the neural network
 * [Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#normalization-layer)
  How to set parameters for normalization layer in the neural network
+
+### Code Layout
 
