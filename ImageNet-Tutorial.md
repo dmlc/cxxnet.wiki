@@ -2,7 +2,7 @@
 This tutorial will guide you train your own super vision model. The default configure will take more than 3GB GPU RAM, so make batch size smaller or larger according to your GPU RAM size.
  
 ### 0.Before you start
-Make sure you have downloaded the ImageNet training data.
+Make sure you have downloaded the ImageNet training data. Resize the picture into size 256 * 258 *3 for later we will crop random 227 * 227 * 3 image while training.
 
 ### 1.Make the image list
 After you get the data, you need to make a [image list file](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file) first. 
