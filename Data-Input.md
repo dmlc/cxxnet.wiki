@@ -94,7 +94,8 @@ The **image_list** is a formatted file. The format is
 ```c++
 image_index\tlabel\tfile_name
 ```
-A valid image list file is like:
+
+A valid image list file is like the following (NO header):
 ```bash
 1       0       cat.5396.jpg
 2       0       cat.11780.jpg
@@ -103,7 +104,7 @@ A valid image list file is like:
 5       0       cat.7937.jpg
 6       1       dog.9329.jpg
 ```
-A sample script is provided to generate image list file for [cat & dog competition in kaggle] (https://www.kaggle.com/c/dogs-vs-cats) is provided to be an [example](https://github.com/antinucleon/cxxnet/blob/master/example/cat_dog/mklst.py).
+
  
 * **image_root** is the path to the folder contains files in the image list file.
 
