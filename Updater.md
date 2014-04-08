@@ -31,7 +31,7 @@ updater = sgd
 eta = 0.01
 momentum = 0.9
 wd = 0.0005
-schedule = constant
+lr:schedule = constant
 ```
 
 #### Exp Decay
@@ -43,11 +43,11 @@ updater = sgd
 eta = 0.01
 momentum = 0.9
 wd = 0.0005
-schedule = expdecay
-start_epoch = 3000
-minimum_lr = 0.001
-gamma = 0.1
-step = 1000
+lr:schedule = expdecay
+lr:start_epoch = 3000
+lr:minimum_lr = 0.001
+lr:gamma = 0.1
+lr:step = 1000
 ```
 * **start_epoch** start learning rate scheduling after epoch
 * **minimum_lr** minimum of learning rate
@@ -63,12 +63,12 @@ updater = sgd
 eta = 0.01
 momentum = 0.9
 wd = 0.0005
-schedule = polydecay
-start_epoch = 3000
-minimum_lr = 0.001
-alpha = 0.01
-gamma = 0.1
-step = 1000
+lr:schedule = polydecay
+lr:start_epoch = 3000
+lr:minimum_lr = 0.001
+lr:alpha = 0.01
+lr:gamma = 0.1
+lr:step = 1000
 ```
 * **start_epoch** start learning rate scheduling after epoch
 * **minimum_lr** minimum of learning rate
