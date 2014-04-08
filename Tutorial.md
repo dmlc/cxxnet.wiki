@@ -13,6 +13,7 @@ cxxnet use iterator to provide data batch to the network trainer. First we need 
 Here is an example for MNIST
 #### Setup training iterator
 This part is about [**Data Iterator**](https://github.com/antinucleon/cxxnet/wiki/Data-Input) setting
+
 * Change _**path_image**_ to the path of training image file, change _**path_label**_  to the path of training label file you download just now
 ```bash
 data = train
@@ -33,6 +34,7 @@ iter = end
 ```
 #### Setup network structure
 This part is about [**Layer Setting**](https://github.com/antinucleon/cxxnet/wiki/Layers)
+
 Network structure start with declaration _"netconfig=start"_ and end with _"netconfig=end"_. They layer is declared in the format _"**layer[** from_num **->** to_num **]** = **layer_type**:nick"_ Then comes the parameters of the layer.
 Here is an example for MNIST
 ```bash
@@ -56,6 +58,7 @@ batch_size = 100
 ```
 #### Setup global parameters
 This part is about [**Global Setting**](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
+
 Global parameters are used for setting the trainer behavior. In this example, we use the following configuration. 
 ```bash
 dev = cpu
@@ -69,6 +72,7 @@ First set working device **dev** ( _cpu_ or _gpu_ ); frequent to save mode **sav
 
 #### Setup learning parameters
 This part is about [**Updater Setting**](https://github.com/antinucleon/cxxnet/wiki/Updater)
+
 learning parameter change the updater behavior. _eta_ is known as learning rate, and _wd_ is known as weight decay. And _momentum_ will help train faster.
 ```bash
 eta = 0.1
