@@ -1,5 +1,5 @@
 #### Introduction
-This page will introduce data input method in cxxnet
+This page will introduce data input method in cxxnet. cxxnet use data iterator to provide data to the neural network.  Iterator do some preprocessing and generate batch for the neural network.
 
 =
 
@@ -17,7 +17,7 @@ This page will introduce data input method in cxxnet
 
 =
 ##### Data Iterator
-* We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image. To boost performance, we provide thread buffer for loading. 
+* We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image. To boost performance, we provide thread buffer for loading. We recommend you use thread buffer in all cases to avoid IO bottle neck.
 Declarer the iterator in the form
 ```bash
 iter = iterator_type
