@@ -18,13 +18,31 @@ If not specify the target, the setting will take effect globally.
 * Basic configuration:
 ```bash
 updater = sgd
-eta = 0.01
-momentum = 0.9
-wd = 0.0005
+lr:eta = 0.01
+lr:momentum = 0.9
+lr:wd = 0.0005
 ```
 * **eta** is known as learning rate, default is 0.01 
 * **momentum** is momentum, default is 0.9
 * **wd** is known as weight decay, default is 0.005
+
+* Global updater setting can be **override** in the layer configuration. eg.
+```bash
+eta = 0.01
+momentum = 0.9
+netconfig=start
+layer[0->1] = fullc:fc1
+  nhidden = 100
+  eta = 0.02
+  momentum = 0.5
+layer[1->2] = sigmoid:se1
+layer[2->3] = fullc:fc1
+  nhidden = 10
+layer[3->3] = softmax
+netconfig=end
+```
+In the layer `fc1`, the learning rate will be `0.02` and momentum will be `0.5`, but layer `fc2` will follow the global setting, whose learning rate will be `0.01` and momentum will be `0.9`
+
 
 =
 #### Learning Rate Scheduling
