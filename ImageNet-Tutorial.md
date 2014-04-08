@@ -42,7 +42,7 @@ im2bin ./train.lst ./resized256_images/ TRAIN.BIN
 Change the iterator path in the [ImageNet.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/ImageNet.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
 By calling 
 ```bash
-cxxnet_learner ./ImageNet.conf 2>eval.log
+bin/cxxnet ./ImageNet.conf 2>eval.log
 ```
 You can save the evaluation result into the file `eval.log` 
 
