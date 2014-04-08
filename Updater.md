@@ -18,9 +18,9 @@ If not specify the target, the setting will take effect globally.
 * Basic configuration:
 ```bash
 updater = sgd
-lr:eta = 0.01
-lr:momentum = 0.9
-lr:wd = 0.0005
+eta = 0.01
+momentum = 0.9
+wd = 0.0005
 ```
 * **eta** is known as learning rate, default is 0.01 
 * **momentum** is momentum, default is 0.9
