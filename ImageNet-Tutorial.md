@@ -5,7 +5,10 @@ This tutorial will guide you train your own super vision model. The default conf
 Make sure you have downloaded the ImageNet training data. Resize the picture into size 256 * 256 *3 for later we will crop random 227 * 227 * 3 image while training.
 
 ### 1.Make the image list
-After you get the data, you need to make a [image list file](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file) first.  The format is ```integer_image_index label_index path_to_image```
+After you get the data, you need to make a [image list file](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file) first.  The format is 
+```
+integer_image_index \t label_index \t path_to_image
+```
 In general, the program will take a list of names of all image, shuffle them, then separate them into training files name list and testing file name list. Write down the list in the  format.
 
 A sample file is provided here
