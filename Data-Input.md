@@ -116,5 +116,5 @@ Image binary iterator aims to reduce to IO cost in random seek. It is especially
 image_list = path to the image list file
 image_bin = path to the image binary file
 ```
-* The **image_list** file is described [above](https://github.com/antinucleon/cxxnet/wiki/_preview#image-list-file)
+* The **image_list** file is described [above](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file)
 * To generate **image_bin** file, you need to use the tool [im2bin](https://github.com/antinucleon/cxxnet/blob/master/tools/im2bin.cpp) in the tools folder.
