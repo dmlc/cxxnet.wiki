@@ -43,7 +43,7 @@ You can save the evaluation result into the file `eval.log`
 
 =
 ### Acknowledgment
-We acknowledge Caffe provided a sample configuration script.
+The network parameter scheduling is adapted from configuration provided by Caffe
 
 =
 ### Reference
