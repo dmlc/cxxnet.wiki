@@ -39,10 +39,10 @@ A sample command:
 im2bin ./train.lst ./resized256_images/ TRAIN.BIN
 ```
 ### 3.Set correct configuration file
-Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
+Change the iterator path in the [ImageNet.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/ImageNet.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
 By calling 
 ```bash
-cxxnet_learner ./Alex.conf 2>eval.log
+cxxnet_learner ./ImageNet.conf 2>eval.log
 ```
 You can save the evaluation result into the file `eval.log` 
 
@@ -50,12 +50,5 @@ You can save the evaluation result into the file `eval.log`
 =
 ### Acknowledgment
 * Reference: Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "ImageNet Classification with Deep Convolutional Neural Networks." NIPS. Vol. 1. No. 2. 2012.
-* The network parameter scheduling is adapted from configuration provided by Caffe
+* The network parameter scheduling is adapted from configuration provided by [Caffe](http://caffe.berkeleyvision.org/) 
 
-
-
-
-
-
-
- 
