@@ -93,12 +93,18 @@ In default, if neither of the two value is set, cxxnet will start training from 
 
 =
 #### Prediction
-* In default, cxxnet treats the configuration file as a training configuration. To make it save out the eval result, add these fields into the configuration file:
+* In default, cxxnet treats the configuration file as a training configuration. To make it predict, you need to add extra data iterator and specify the task to be `pred` and model you want to use to do prediction. For example
 ```bash
-task = predict
-model_in = ./models/0014.model
+# Data Iterator Setting
 pred = pred.txt
+iter = mnist
+iterator_optition_1 = ..
+iterator_optition_1 = ...
+iter = end
+# Global Setting
+task = pred
+model_in = ./models/0014.model
 ```
-* In which the _*mode_in*_ is the path to the model which we need to use for prediction. The _*pred*_ field is the file we will save the result.
+* In which the _*mode_in*_ is the path to the model which we need to use for prediction. The _*pred*_ field is the file we will save the result. The iterator configuration is same to traditional iterator.
 
 
