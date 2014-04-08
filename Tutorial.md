@@ -103,8 +103,6 @@ The prediction result will be stored in the pred.txt
 
 ### Continue Training
 ===
-Reference configuration example [MNIST_continue.conf]
-(https://github.com/antinucleon/cxxnet/blob/master/example/MNIST/MNIST_continue.conf)
 
 Now we get a model file `models/0014.model`. 
 Add these configuration into the original configuration file:
@@ -112,7 +110,7 @@ Add these configuration into the original configuration file:
 max_round = 3
 model_in = ./models/0014.model
 ```
-Then run `../../cxxnet_learner MNIST.conf` or './run.sh MNIST_continue.conf', it will continue train extra 3 round based on previous model
+Then run `../../cxxnet_learner MNIST.conf`, it will continue train extra 3 round based on previous model.
 If use `continue=1` instead of `model_in`, cxxnet will search the model folder and use the model file with largest number.
 
 ### Convolution Example
