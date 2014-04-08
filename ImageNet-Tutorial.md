@@ -8,6 +8,21 @@ Make sure you have downloaded the ImageNet training data.
 After you get the data, you need to make a [image list file](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-list-file) first. 
 In general, the program will take a list of names of all image, shuffle them, then separate them into training files name list and testing file name list. Write down the list in the [image list file]() format.
 
+A sample file is provided here
+```bash
+895099  464     n04467665_17283.JPEG
+10025081        412     ILSVRC2010_val_00025082.JPEG
+74181   789     n01915811_2739.JPEG
+10035553        859     ILSVRC2010_val_00035554.JPEG
+10048727        929     ILSVRC2010_val_00048728.JPEG
+94028   924     n01980166_4956.JPEG
+1080682 650     n11807979_571.JPEG
+972457  633     n07723039_1627.JPEG
+7534    11      n01630670_4486.JPEG
+1191261 249     n12407079_5106.JPEG
+
+```
+
 ### 2.Make the binary file
 Although you can use image iterator now. the disk random seek will make the training process extremely slow. So **you'd better generate binary file for training and use imgbin iterator** .
 
@@ -15,6 +30,10 @@ To generate binary image, you need to use *im2bin* in the tool folder. The im2bi
 
 ### 3.Set correct configuration file
 Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
+By calling 
+```bash
+cxxnet_learner ./Alex.conf 2>eval.log'
+```
+You can save the evaluation result into the file `eval.log` 
 
-### Acknowledgement
  
