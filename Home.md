@@ -22,5 +22,5 @@ This is the documentation for cxxnet, the fastest and easiest implementation for
 * [Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#normalization-layer)
  How to set parameters for normalization layer in the neural network
 
-### Using cxxnet to train on a full ImageNet dataset 
+### Train on a full ImageNet dataset 
 ### Make improvement to cxxnet
