@@ -3,14 +3,22 @@ This is the documentation for cxxnet, a fast and short implementation for neural
 ### Getting started
 * Read [Tutorial](tutorial) to get started, play cxxnet on MNIST, run a feed forward neural network and convolution neural network in 3 minutes!
 
-
+=
 ### Parameter Setting
+
+#### Global Setting
 * [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#global-setting)
  How to set global parameters for neural network
+
+#### Data Input Setting
 * [Data Iterator](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#data-iterator)
  How to set data iterator for your own data
+
+#### Updater Setting
 * [Updater](https://github.com/antinucleon/cxxnet/wiki/Setting-for-CXXNET#updater)
  How to set hyper-parameters for learning procedure
+
+#### [Layer Setting](https://github.com/antinucleon/cxxnet/wiki/Layers)
 * [Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#connection-layer)
  How to set parameters for layer connect the neural network
 * [Activation Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#activation-layer)
@@ -22,6 +30,8 @@ This is the documentation for cxxnet, a fast and short implementation for neural
 * [Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#normalization-layer)
  How to set parameters for normalization layer in the neural network
 
+
+=
 ### Code Layout
 * [core](https://github.com/antinucleon/cxxnet/tree/master/cxxnet/core): core implementation of layers and updaters of neural net
 * [nnet](https://github.com/antinucleon/cxxnet/tree/master/cxxnet/nnet): implementation of network that connects layers and updaters together
