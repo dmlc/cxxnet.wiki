@@ -14,6 +14,6 @@ Although you can use image iterator now. the disk random seek will make the trai
 To generate binary image, you need to use *im2bin* in the tool folder. The im2bin will take the path of _image list file_ you generated just now, _root path_ of the images and the _output file path_ as input. This process usually take several hours, so be patient. :)
 
 ### 3.Set correct configuration file
-Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 epoch, you can see some reasonable result.
+Change the iterator path in the [Alex.conf](https://github.com/antinucleon/cxxnet/blob/master/example/ImageNet/Alex.conf) to point to your _image list file_ and _image binary file_ correctly, then just run as MNIST example. After about 20 round, you can see some reasonable result.
 
  
