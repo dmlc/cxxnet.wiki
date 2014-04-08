@@ -32,6 +32,10 @@ This page will introduce layers supported by cxxnet, including
 **Normalization Layer**
 * [Local Response Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#local-response-normalization)
 
+
+=
+**Local Setting**
+* [Local Setting to Override Gloabal Setting](https://github.com/antinucleon/cxxnet/wiki/Layers#override-global-setting)
 =
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
@@ -169,5 +173,6 @@ layer[0->1] = fullc:fc1
   nhidden = 50
   random_type = xavier
 netconfig = end
+```
 Globally the network will use Gaussian method to initialize weight, but in `fc1`, the weight will be initialized by using Xavier method. 
 ```
