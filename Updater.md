@@ -16,9 +16,9 @@ eta = 0.01
 momentum = 0.9
 wd = 0.0005
 ```
-* **eta** is known as learning rate
-* **momentum** is momentum
-* **wd** is known as weight decay
+* **eta** is known as learning rate, default is 0.01 
+* **momentum** is momentum, default is 0.9
+* **wd** is known as weight decay, default is 0.005
 
 =
 #### Learning Rate Scheduling
@@ -46,12 +46,12 @@ wd = 0.0005
 lr:schedule = expdecay
 lr:start_epoch = 3000
 lr:minimum_lr = 0.001
-lr:gamma = 0.1
+lr:gamma = 0.5
 lr:step = 1000
 ```
-* **lr:start_epoch** start learning rate scheduling after epoch
-* **lr:minimum_lr** minimum of learning rate
-* **lr:gamma** learning decay param
+* **lr:start_epoch** start learning rate scheduling after epoch, default is 0
+* **lr:minimum_lr** minimum of learning rate, default is 0.0001
+* **lr:gamma** learning decay param, default is 0.5
 
 
 #### Poly Decay
@@ -66,12 +66,12 @@ wd = 0.0005
 lr:schedule = polydecay
 lr:start_epoch = 3000
 lr:minimum_lr = 0.001
-lr:alpha = 0.01
+lr:alpha = 0.5
 lr:gamma = 0.1
 lr:step = 1000
 ```
-* **lr:start_epoch** start learning rate scheduling after epoch
-* **lr:minimum_lr** minimum of learning rate
-* **lr:gamma** learning decay param
-* **lr:alpha** learning decay param
+* **lr:start_epoch** start learning rate scheduling after epoch, default is 0
+* **lr:minimum_lr** minimum of learning rate, default is 0.00001
+* **lr:gamma** learning decay param, default is 0.5
+* **lr:alpha** learning decay param, default is 0.5
 
