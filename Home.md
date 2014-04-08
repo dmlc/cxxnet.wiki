@@ -5,7 +5,7 @@ This is the documentation for cxxnet, a short and fast implementation for neural
 
 =
 ### Parameter Setting
-To understand more about cxxnet setting, this section will introduce all parameters of cxxnet and the effect of parameters. In general, cxxnet configuration file contains 4 parts: 
+To understand more about cxxnet setting, this section will introduce all parameters of cxxnet and the effect of parameters. In general, cxxnet configuration file contains 4 kinds of configurations in a single file: 
 
 * [Global Setting](https://github.com/antinucleon/cxxnet/wiki/Global-Setting)
  - How to set global parameters for neural network, related to device selection, running control.
