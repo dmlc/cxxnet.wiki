@@ -1,5 +1,5 @@
 ### Introduction
-ImageNet is the
+This tutorial will guide you train your own super vision model. The default configure will take more than 3GB GPU RAM, so make batch size smaller or larger according to your GPU RAM size.
  
 ### 0.Before you start
 Make sure you have downloaded the ImageNet training data.
