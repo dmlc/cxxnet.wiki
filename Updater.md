@@ -49,9 +49,9 @@ lr:minimum_lr = 0.001
 lr:gamma = 0.1
 lr:step = 1000
 ```
-* **start_epoch** start learning rate scheduling after epoch
-* **minimum_lr** minimum of learning rate
-* **gamma** learning decay param
+* **lr:start_epoch** start learning rate scheduling after epoch
+* **lr:minimum_lr** minimum of learning rate
+* **lr:gamma** learning decay param
 
 
 #### Poly Decay
@@ -70,8 +70,8 @@ lr:alpha = 0.01
 lr:gamma = 0.1
 lr:step = 1000
 ```
-* **start_epoch** start learning rate scheduling after epoch
-* **minimum_lr** minimum of learning rate
-* **gamma** learning decay param
-* **alpha** learning decay param
+* **lr:start_epoch** start learning rate scheduling after epoch
+* **lr:minimum_lr** minimum of learning rate
+* **lr:gamma** learning decay param
+* **lr:alpha** learning decay param
 
