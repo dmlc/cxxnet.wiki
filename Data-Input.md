@@ -35,7 +35,8 @@ iter = end
 **Iterations**
 * [MNSIT](https://github.com/antinucleon/cxxnet/wiki/Data-Input#mnist-iterator)
 * [CIFAR](https://github.com/antinucleon/cxxnet/wiki/Data-Input#cifar-iterator)
-* [Image/Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image/image-binary-iterator)
+* [Image and Image Binary](https://github.com/antinucleon/cxxnet/wiki/Data-Input#image-and-image-binary-iterator)
+
 =
 ##### MNIST/CIFAR Preprocessing Options
 ```bash
@@ -69,7 +70,7 @@ batch5 = 0
 * **test** , **batch1** , **batch2** , **batch3** , **batch4** , **batch5** , is binary variable to choose which batch file to be used.
 
 =
-##### Image/Image Binary Iterator
+##### Image and Image Binary Iterator
 There are two ways to load images, image iterator that takes list of images in the disk, and image binary iterator that reads images from a packed binary file. Usually, I/O is a bottle neck, and image binary iterator makes training faster. However, we also provide image iterator for convenience
 
 * Preprocessing Option for Image/Image Binary
