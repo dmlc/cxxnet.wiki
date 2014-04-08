@@ -28,8 +28,10 @@ wd = 0.0005
 
 * Global updater setting can be **override** in the layer configuration. eg.
 ```bash
+# Global setting
 eta = 0.01
 momentum = 0.9
+# Layer setting
 netconfig=start
 layer[0->1] = fullc:fc1
   nhidden = 100
