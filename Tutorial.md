@@ -1,3 +1,8 @@
+## Introduction
+This tutorial will show you how to use cxxnet train a feed forward neural network, then show you how to modify the feed forward network to a simple convolution neural network.
+
+### Feed Forward Example
+===
 #### Reference configuration example [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf)
 ### Before you start
 * Download the [MNIST](http://yann.lecun.com/exdb/mnist/) dataset, keep the gz files and don't decompress it
@@ -39,7 +44,7 @@ layer[2->3] = fullc:fc1
 layer[3->3] = softmax
 netconfig=end
 ```
-Notice some special layer like _softmax_ and _dropout_ use self-loop.
+Notice some special layer like _softmax_ and _dropout_ use self-loop, which means the input node equals output node.
 #### Setup input size and batch size
 In this section, we need to set the input shape and batch size. The input shape should be 3 numbers, split by ','; The 3 numbers is channel, height and width for 3D input or 1, 1, dim for 1D vector input. In this example it is 
 ```bash
@@ -90,3 +95,64 @@ run
 cxxnet_learner ./example/MNIST.conf
 ```
 The prediction result will be stored in the pred.txt
+
+### Convolution Example
+===
+Use convolution layer is easy in cxxnet. Based on previous configuration, make the following changes
+* Data Iterator, set `input_flat = 0` to make input in 3D: (1,28,28)
+```bash
+data = train
+iter = mnist
+    path_img = "../data/mnist/train-images-idx3-ubyte.gz"
+    path_label = "../data/mnist/train-labels-idx1-ubyte.gz"
+    input_flat = 0
+    shuffle = 1
+iter = end
+
+eval = test
+iter = mnist
+    input_flat = 0
+    path_img = "../data/mnist/t10k-images-idx3-ubyte.gz"
+    path_label = "../data/mnist/t10k-labels-idx1-ubyte.gz"
+iter = end
+
+```
+* Update a convolution network structure
+```bash
+netconfig=start
+layer[0->1] = conv:cv1
+  kernel_size = 3
+  pad = 1
+  stride = 2
+  nchannel = 32
+  random_type = xavier
+layer[1->2] = max_pooling
+  kernel_size = 3
+  stride = 2
+layer[2->3] = flatten
+layer[3->3] = dropout
+  threshold = 0.5
+layer[3->4] = fullc:fc1
+  nhidden = 100
+  init_sigma = 0.01
+layer[4->5] = sigmoid:se1
+layer[5->6] = fullc:fc1
+  nhidden = 10
+  init_sigma = 0.01
+layer[6->6] = softmax
+netconfig=end
+```
+
+* Set trainer input shape
+```bash
+input_shape = 1,28,28
+```
+* Try to use GPU train the conv net, set `dev=gpu`
+```bash
+dev = gpu
+```
+* Then run
+```bash
+cxxnet_learner ./example/MNIST.conf
+```
+You will get a result near 99% in a few seconds.
