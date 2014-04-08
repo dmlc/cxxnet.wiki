@@ -1,10 +1,14 @@
 #### Introduction
 This page will introduce layers supported by cxxnet, including
+
+=
+**Connection Layer**
 * [Flatten Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#flatten-layer) 
 * [Fully Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#fully-connection-layer) 
 * [Drop Connection Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#drop-connection-layer)
 
 =
+**Activation Layer**
 * [Rectified Linear Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#rectified-linear)
 * [Tanh Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#tanh)
 * [Sigmoid Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#sigmoid)
@@ -13,14 +17,17 @@ This page will introduce layers supported by cxxnet, including
 * [Softmax Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#softmax)
 
 =
+**Convolution and Pooling Layer**
 * [Convolution Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#convolution-layer)
 * [Max Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#max-pooling)
 * [Sum Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#sum-pooling)
 * [Average Pooling Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#average-pooling)
 
 =
+**Normalization Layer**
 * [Local Response Normalization Layer](https://github.com/antinucleon/cxxnet/wiki/Layers#local-response-normalization)
 
+=
 #### Connection Layer
 Connection Layer is used to connect two nodes. We provide three connection layers; _Flatten Layer_ , _Fully Connection_ and _Drop Connection_ .
 
