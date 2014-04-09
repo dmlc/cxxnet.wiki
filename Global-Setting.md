@@ -9,7 +9,7 @@ This page will introduce global setting in cxxnet, including:
 
 =
 #### Global setting
-Global setting is to set parameters which is used globally. Global setting parameters are in any sectiions outside netconfig and iter. To understand better, you may find compare to the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) can be helpful.
+Global setting is to set parameters which are used globally. Global setting parameters are in any sections outside netconfig and iter. To understand better, you may find compare to the [MNIST.conf](https://github.com/antinucleon/cxxnet/blob/master/example/MNIST.conf) can be helpful.
 
 Indeed you can set any parameter in the global area. Local setting has higher privilege and is able to override the global setting if they are in same name. 
 
@@ -19,7 +19,7 @@ Indeed you can set any parameter in the global area. Local setting has higher pr
 ```bash
 cxxnet_learner config.conf dev=gpu
 ```
-Then the program will run in gpu mode. Note in command line mode, we must ensure ```dev=gpu``` contains no space so that they are passed in as single argument. The settings in command line will override settings in config file, this allows easy change of parameters via command line if you want to quick try different kinds of options.
+Then the program will run in gpu mode. Note in command line mode, we must ensure ```dev=gpu``` contains no space so that they are passed in as single argument. The settings in command line will override settings in config file; this allows easy change of parameters via command line if you want to quick try different kinds of options.
 
 =
 #### Set working hardware
@@ -31,7 +31,7 @@ dev = cpu
 ```bash
 dev = gpu
 ```
-We can also set specific device(say device 1) by using
+We can also set specific device (say device 1) by using
 ```bash
 dev = gpu:1
 ```
@@ -64,9 +64,9 @@ There are two field handle training round together: _**num_round**_ and _**max_r
 num_round = 15
 max_round = 15
 ```
-This configuration will  make cxxnet train for 15 round on the training data.
+This configuration will make cxxnet train for 15 rounds on the training data.
 
-More example, 
+More examples, 
 ```bash
 num_round = 50
 max_round = 2
@@ -85,11 +85,11 @@ model_dir = path_of_dir_to_save_model
 ```conf
 model_in = path of model file
 ```
-* Alternatively, if you save model every round(save_model=1), then you can use option continue, cxxnet will automatically search the lastest model and start from that model
+* Alternatively, if you save model every round (save_model=1), then you can use option continue, cxxnet will automatically search the latest model and start from that model
 ```conf
 continue = 1
 ```
-In default, if neither of the two value is set, cxxnet will start training from start.
+In default, if neither of the two values is set, cxxnet will start training from start.
 
 =
 #### Prediction
@@ -106,5 +106,4 @@ task = pred
 model_in = ./models/0014.model
 ```
 * In which the _*mode_in*_ is the path to the model which we need to use for prediction. The _*pred*_ field is the file we will save the result. The iterator configuration is same to traditional iterator.
-
 
