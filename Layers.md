@@ -1,5 +1,5 @@
 #### Introduction
-All layer configuration comes into 
+All layer configurations comes into 
 ```bash
 netconfig = start
 layer[from->to] = layer_type:nick
@@ -15,7 +15,7 @@ Layers contains weight ( _Connection Layers_, _Convolution Layers_ ) require ran
 random_type = gaussian
 init_sigma = 0.01
 ```
-We extra provide Xavier initialization method, by using the cofiguration
+We extra provide Xavier initialization method, by using the configuration
 ```bash
 random_type = xavier
 ````
@@ -204,4 +204,3 @@ layer[3->4] = lrn
 ``` 
 * **local_size** change the nearby kernel size to be evaluated 
 * **alpha, beta and knorm** is normalization param.
-
