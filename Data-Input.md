@@ -1,5 +1,5 @@
 #### Introduction
-This page will introduce data input method in cxxnet. cxxnet use data iterator to provide data to the neural network.  Iterator do some preprocessing and generate batch for the neural network.
+This page will introduce data input method in cxxnet. cxxnet use data iterator to provide data to the neural network.  Iterators do some preprocessing and generate batch for the neural network.
 
 * We provide basic iterators for MNIST, CIFAR-10, Image, Binary Image.
 * To boost performance, we provide thread buffer for loading. 
