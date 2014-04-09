@@ -79,6 +79,15 @@ eta = 0.1
 momentum = 0.9
 wd  = 0.0
 ```
+Alternatively, we can set parameters specifically for bias and weight connections, using following configs.
+```bash
+wmat:eta = 0.1
+bias:eta = 0.2
+momentum = 0.9
+wd  = 0.0
+```
+Here we set ```0.1``` learning rate for weight connections, and ```0.2``` learning rate for bias. Adding prefix ```wmat:``` to any parameter settings and they will be only applied to weight connections. While ```bias:```  stands for update parameters of bias 
+
 #### Metric method
 For classification, we use _error_ to metric performance. So set
 ```bash
