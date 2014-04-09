@@ -1,5 +1,5 @@
 #### Introduction 
-this page introduce updater setting for cxxnet
+This page introduce updater setting for cxxnet
 
 * [General SGD Updater](https://github.com/antinucleon/cxxnet/wiki/Updater#updater)
 * [Constant Learning Rate Scheduling](https://github.com/antinucleon/cxxnet/wiki/Updater#constant-scheduling)
@@ -48,10 +48,10 @@ In the layer `fc1`, the learning rate will be `0.02` and momentum will be `0.5`,
 
 =
 #### Learning Rate Scheduling
-There are some advanced feature for SGDUpdater, like learning rate scheduling. We provides 3 learning rate scheduling method: _constant_ , _expdecay_ and _polydecay_ .
+There are some advanced features for SGDUpdater, like learning rate scheduling. We provides 3 learning rate scheduling method: _constant_ , _expdecay_ and _polydecay_ .
 
 #### Constant Scheduling
-* Example of **constant** scheduling : In this way the learning rate keep same
+* Example of **constant** scheduling: In this way the learning rate keep same
 ```bash
 updater = sgd
 eta = 0.01
@@ -81,9 +81,9 @@ lr:step = 1000
 
 
 #### Poly Decay
-Polynomial learning rate decay adjust the learning rate like this formula:
+Polynomial learning rate decay adjusts the learning rate like this formula:
 `new_learning_rate = base_learning_rate * pow( 1.0 + (epoch/step) * gamma, -alpha )` 
-* Example of **polydecay**  scheduling: In this way the learning rate drop in polynomial way
+* Example of **polydecay** scheduling: In this way the learning rate drop in polynomial way
 ```bash
 updater = sgd
 eta = 0.01
@@ -100,4 +100,3 @@ lr:step = 1000
 * **lr:minimum_lr** minimum of learning rate, default is 0.00001
 * **lr:gamma** learning decay param, default is 0.5
 * **lr:alpha** learning decay param, default is 0.5
-
