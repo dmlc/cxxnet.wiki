@@ -12,7 +12,7 @@ After you get the data, you need to make a [image list file](https://github.com/
 ```
 integer_image_index \t label_index \t path_to_image
 ```
-In general, the program will take a list of names of all image, shuffle them, then separate them into training files name list and testing file name list. Write down the list in the  format.
+In general, the program will take a list of names of all image, shuffle them, then separate them into training files name list and testing file name list. Write down the list in the format.
 
 A sample file is provided here
 ```bash
@@ -32,7 +32,7 @@ A sample file is provided here
 ### 2.Make the binary file
 Although you can use image iterator now. the disk random seek will make the training process extremely slow. So **you'd better generate binary file for training and use imgbin iterator** .
 
-To generate binary image, you need to use *im2bin* in the tool folder. The im2bin will take the path of _image list file_ you generated just now, _root path_ of the images and the _output file path_ as input. This process usually take several hours, so be patient. :)
+To generate binary image, you need to use *im2bin* in the tool folder. The im2bin will take the path of _image list file_ you generated just now, _root path_ of the images and the _output file path_ as input. These processes usually take several hours, so be patient. :)
 
 A sample command:
 ```bash
@@ -51,4 +51,3 @@ You can save the evaluation result into the file `eval.log`
 ### Acknowledgment
 * Reference: Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "ImageNet Classification with Deep Convolutional Neural Networks." NIPS. Vol. 1. No. 2. 2012.
 * The network parameter scheduling is adapted from configuration provided by [Caffe](http://caffe.berkeleyvision.org/) 
-
