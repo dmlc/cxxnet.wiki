@@ -26,7 +26,7 @@ wd = 0.0005
 * **momentum** is momentum, default is 0.9
 * **wd** is known as weight decay, default is 0.005
 
-* Global updater setting can be **override** in the layer configuration. eg.
+* Global updater setting can be **overridden** in the layer configuration. eg.
 ```bash
 # Global setting
 eta = 0.01
