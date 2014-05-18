@@ -19,7 +19,7 @@ To understand more about cxxnet setting, this section will introduce all paramet
 =
 ### Guide to train ImageNet
 * Read the [Guide](https://github.com/antinucleon/cxxnet/wiki/ImageNet-Tutorial) to start train your own ImageNet Model. 
-* We will post a pretrained ImageNet Model soon.
+* We have released pretrianed model on (ImageNet 2010 Dataset)[https://github.com/antinucleon/cxxnet/wiki/ImageNet-Tutorial#use-pretrained-model]
 
 =
 ### Code Layout
