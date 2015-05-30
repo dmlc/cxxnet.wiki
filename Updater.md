@@ -1,10 +1,10 @@
 #### Introduction 
 This page introduce updater setting for cxxnet
 
-* [General SGD Updater](https://github.com/antinucleon/cxxnet/wiki/Updater#updater)
-* [Constant Learning Rate Scheduling](https://github.com/antinucleon/cxxnet/wiki/Updater#constant-scheduling)
-* [Exp Decay Learning Rate Scheduling](https://github.com/antinucleon/cxxnet/wiki/Updater#exp-decay)
-* [Poly Decay Learning Rate Scheduling](https://github.com/antinucleon/cxxnet/wiki/Updater#poly-decay)
+* [General SGD Updater](Updater#updater)
+* [Constant Learning Rate Scheduling](Updater#constant-scheduling)
+* [Exp Decay Learning Rate Scheduling](Updater#exp-decay)
+* [Poly Decay Learning Rate Scheduling](Updater#poly-decay)
 
 =
 #### Updater
